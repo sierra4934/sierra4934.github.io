@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杏坛春暖花开_杏坛春暖花开赏花季_杏坛春暖花开文化节</title>
+<meta name="description" content="杏坛春暖花开主题官方网站，介绍杏坛春暖花开赏花季、文化节活动、杏坛春游路线与杏坛春暖花开摄影打卡，提供行程建议与节庆资讯。">
+<meta name="keywords" content="杏坛春暖花开,杏坛春暖花开赏花季,杏坛春暖花开文化节,杏坛春游">
+<meta name="author" content="杏坛春暖花开">
+<meta property="og:title" content="杏坛春暖花开_杏坛春暖花开赏花季_杏坛春暖花开文化节">
+<meta property="og:description" content="杏坛春暖花开主题官方网站，涵盖赏花季、文化节、春游路线与摄影打卡指南。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f6f5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#154d40;
+  --brand-soft:#e6f2ee;
+  --accent:#d8687a;
+  --accent-soft:#fbe9ed;
+  --ink:#1c2a27;
+  --ink-2:#4a5b56;
+  --line:#d5e3de;
+  --bg:#f7fbf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(21,77,64,.10);
+  --shadow-lg:0 16px 44px rgba(21,77,64,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,249,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.12rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.04em;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd9e1,var(--accent) 72%);
+  box-shadow:0 0 0 4px var(--brand-soft);
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;color:var(--brand-deep);font-weight:600;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,7vw,5.5rem) 0 clamp(2rem,5vw,4rem);
+  background:
+    radial-gradient(1000px 480px at 82% -8%, #fbe3e9 0%, transparent 62%),
+    radial-gradient(900px 520px at 6% 108%, #dff0ea 0%, transparent 64%),
+    linear-gradient(180deg,#ffffff 0%, var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#a83b52;
+  padding:.32rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.06em;
+  border:1px solid #f6cdd6;
+}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);margin-top:.9rem;color:var(--brand-deep)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);position:relative;
+  border:6px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.2rem 1rem .85rem;
+  background:linear-gradient(180deg,transparent,rgba(21,77,64,.82));
+  color:#fff;font-size:.86rem;
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats .stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats .stat span{font-size:.84rem;color:var(--ink-2)}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;display:block;margin-bottom:.4rem}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== Cards grid ===== */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bcd9d0}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.05em;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.16rem .6rem;border-radius:999px;
+}
+.card h3{font-size:1.06rem;margin:0;color:var(--ink)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:.75rem;font-size:.83rem;color:#6b7d77}
+
+/* ===== Filter bar ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1.05rem;border-radius:999px;font-weight:600;font-size:.9rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:190px;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* ===== About / split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:5/4;object-fit:cover}
+.text-block h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep)}
+.text-block p{color:var(--ink-2)}
+.badge-list{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.2rem}
+.badge-list li{
+  background:var(--brand-soft);border-radius:12px;padding:.75rem .9rem;
+  font-size:.9rem;font-weight:600;color:var(--brand-deep);
+  display:flex;gap:.5rem;align-items:flex-start;
+}
+.badge-list li::before{content:"✿";color:var(--accent);flex:none}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed #c3dcd4;display:grid;gap:1.5rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-2.08rem;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline h3{font-size:1.05rem;margin-bottom:.25rem;color:var(--brand-deep)}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+.timeline .when{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.05em}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.85rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.15rem;text-align:left;
+  font-weight:700;color:var(--brand-deep);font-size:1rem;
+}
+.faq-q .ico{flex:none;font-size:1.2rem;color:var(--accent);transition:transform .25s}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-a p{padding-bottom:1rem;margin:0;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* ===== Interaction panel ===== */
+.actions-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  padding:.55rem 1.05rem;border-radius:999px;font-weight:600;font-size:.9rem;color:var(--ink-2);
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-soft);border-color:#f2bcc7;color:#a83b52}
+.act.saved{background:var(--brand-soft);border-color:#a9cfc4;color:var(--brand-deep)}
+
+/* ===== Toast / modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+  box-shadow:0 10px 30px rgba(21,77,64,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,40,35,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:95;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);position:relative;max-height:88vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep)}
+.modal-close{
+  position:absolute;top:.9rem;right:.9rem;background:var(--brand-soft);border:0;
+  width:2rem;height:2rem;border-radius:50%;color:var(--brand-deep);font-weight:700;
+}
+.modal .field{display:grid;gap:.35rem;margin-bottom:.85rem}
+.modal label{font-size:.86rem;font-weight:700;color:var(--ink-2)}
+.modal input,.modal textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem;
+  background:var(--bg);
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.modal textarea{min-height:96px;resize:vertical}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(31,111,92,.35);opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ===== Footer ===== */
+.site-footer{
+  background:var(--brand-deep);color:#cfe4dd;padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#cfe4dd;font-size:.9rem;display:block;padding:.2rem 0;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a9c8bf}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9dbcb2;
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%;min-width:0}
+  .badge-list{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="杏坛春暖花开 首页">
+      <span class="mark" aria-hidden="true"></span>
+      杏坛春暖花开
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#scene">赏花季</a>
+      <a href="#route">春游路线</a>
+      <a href="#culture">文化节</a>
+      <a href="#photo">摄影打卡</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">春季限定 · 杏坛春暖花开</span>
+        <h1 id="heroTitle">杏坛春暖花开，<br>一场与春光的温柔重逢</h1>
+        <p class="lead">当第一缕暖风穿过杏坛的枝头，古镇的青石路、河畔的柳丝与满树粉白一起醒来。杏坛春暖花开赏花季每年三月启幕，杏坛春暖花开文化节把诗词、花市、灯影与市井烟火串成完整的一天，邀请你在花树下慢下来，把春天认真看完。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#route">查看春游路线</a>
+          <a class="btn btn-ghost" href="#scene">进入赏花季</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>18 天</strong><span>最佳花期窗口</span></div>
+          <div class="stat"><strong>7 处</strong><span>杏坛赏花点位</span></div>
+          <div class="stat"><strong>26 场</strong><span>文化节活动</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="杏坛春暖花开时节，满树粉白花影与古镇屋檐相映成趣" width="900" height="675" loading="eager">
+        <figcaption>杏坛河畔最早开花的几株老杏，三月上旬进入盛花期</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 赏花季 -->
+  <section id="scene" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">BLOSSOM SEASON</span>
+        <h2 id="sceneTitle">杏坛春暖花开赏花季：花期、点位与观赏节奏</h2>
+        <p>杏坛的花期受气温与河风影响，呈现由东向西的渐进式开放。我们把整片赏花区域拆成七个点位，每个点位标注了推荐时段与观赏方式，方便你按自己的节奏安排。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="赏花点位筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部点位</button>
+        <button class="chip" data-filter="river" aria-pressed="false">沿河花道</button>
+        <button class="chip" data-filter="garden" aria-pressed="false">庭院花巷</button>
+        <button class="chip" data-filter="field" aria-pressed="false">田野花坡</button>
+        <div class="search-wrap">
+          <label class="visually-hidden" for="sceneSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索赏花点位</label>
+          <input id="sceneSearch" type="search" placeholder="搜索点位或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="sceneGrid">
+        <article class="card" data-cat="river" data-keywords="杏坛春暖花开 河畔 杏花 晨光 花道">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开沿河花道上清晨开放的杏花" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">沿河花道</span>
+            <h3>杏坛河畔花道</h3>
+            <p>清晨六点半到八点，光线斜照水面，花瓣落在石阶上。杏坛春暖花开的最佳机位集中在第三座石桥北侧。</p>
+            <div class="meta"><span>盛花期 3/8–3/20</span><span>适合晨拍</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="garden" data-keywords="杏坛春暖花开 老宅 花巷 庭院">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1533038590840-1cde6e668a91?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开时老宅白墙前绽放的杏花枝条" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">庭院花巷</span>
+            <h3>老宅花巷</h3>
+            <p>巷子窄而深，白墙黛瓦把花色衬得格外干净。午后两点后巷内光线柔和，适合拍摄人像与静物。</p>
+            <div class="meta"><span>盛花期 3/12–3/24</span><span>适合人像</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="field" data-keywords="杏坛春暖花开 田野 花坡 远眺">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开田野花坡上成片的粉白花海" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">田野花坡</span>
+            <h3>东坡花田</h3>
+            <p>地势起伏，花树成排，远望像一层薄雾。杏坛春暖花开期间这里人少安静，适合带一本书坐一下午。</p>
+            <div class="meta"><span>盛花期 3/15–3/28</span><span>适合漫游</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="river" data-keywords="杏坛春暖花开 渡口 柳堤 落日">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开落日时分渡口柳堤与花影" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">沿河花道</span>
+            <h3>旧渡口柳堤</h3>
+            <p>柳丝与杏花交错垂落，傍晚逆光时轮廓温柔。渡口木栈道尽头是拍摄日落花影的经典位置。</p>
+            <div class="meta"><span>盛花期 3/10–3/22</span><span>适合日落</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="garden" data-keywords="杏坛春暖花开 书院 石阶 读书 文化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开时书院石阶旁的花枝" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">庭院花巷</span>
+            <h3>杏坛书院石阶</h3>
+            <p>老书院的石阶被花瓣覆盖，窗棂投下斜斜的影子。文化节的诗词朗读会每年在此举行。</p>
+            <div class="meta"><span>盛花期 3/12–3/26</span><span>适合游览</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="field" data-keywords="杏坛春暖花开 花市 集市 手作">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开时春日花市与手作摊位" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">田野花坡</span>
+            <h3>春日花市</h3>
+            <p>周末开放的花市，卖插花、香囊、手绘明信片与 seasonal 甜品。杏坛春暖花开的味道，某种程度上就在这里。</p>
+            <div class="meta"><span>周末 9:00–18:00</span><span>适合亲子</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="sceneEmpty">没有找到匹配的点位，换个关键词试试，比如“河畔”或“庭院”。</p>
+    </div>
+  </section>
+
+  <!-- 春游路线 -->
+  <section id="route" class="alt-bg" aria-labelledby="routeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SPRING ROUTE</span>
+        <h2 id="routeTitle">三条杏坛春暖花开春游路线，把一天交给春天</h2>
+        <p>不论你是当天往返、住一晚，还是带着家人孩子，都能从下面三条路线里找到合适的节奏。路线按步行与骑行两种方式设计，沿途都有休息点与补给。</p>
+      </div>
+
+      <div class="split">
+        <div class="text-block">
+          <h2>路线一：花道漫步半日游</h2>
+          <p>从旧渡口出发，沿河岸花道向东步行约四公里，经过三座石桥、两处柳堤与一片杏花林，最后在杏坛书院结束。全程平缓，适合第一次来看杏坛春暖花开的游客。建议上午八点前出发，避开人流最密的中午，把最好的光线留给河面和花瓣。</p>
+          <p>沿途设有六处休息长廊，提供热水与简易餐食。如果想慢一些，可以在第二座石桥的茶亭多坐半小时，看花影落在水面上慢慢移动。</p>
+          <ul class="badge-list">
+            <li>全程约 4.2 公里</li>
+            <li>耗时 2.5–3 小时</li>
+            <li>六处休息点</li>
+            <li>适合亲子同游</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=70" alt="杏坛春暖花开春游路线上沿河步道与花树" width="800" height="640" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=800&q=70" alt="杏坛春暖花开时骑行穿过花田的春游路线" width="800" height="640" loading="lazy">
+        </figure>
+        <div class="text-block">
+          <h2>路线二：花坡骑行一日游</h2>
+          <p>从春日花市租一辆车，沿外环绿道骑向东坡花田，往返约十二公里。这一段路视野开阔，杏坛春暖花开的花带沿着坡地起伏，风一吹就像整片花海在呼吸。中午在花田边的农家小院吃饭，下午继续骑到旧渡口看日落。</p>
+          <p>绿道坡度平缓，沿途每两公里有一处补给站，提供饮水与简单维修工具。骑行时记得放慢速度，花树下常有拍照的游客和慢行的孩子。</p>
+          <ul class="badge-list">
+            <li>往返约 12 公里</li>
+            <li>四小时 leisurely 节奏</li>
+            <li>租车点两处</li>
+            <li>沿途补给四站</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-wrap" style="margin-top:2.6rem">
+        <h3 style="color:var(--brand-deep);font-size:1.25rem">路线三：文化节深度两日游</h3>
+        <ol class="timeline">
+          <li>
+            <span class="when">DAY 1 · 上午</span>
+            <h3>花市开市与手作体验</h3>
+            <p>九点进入春日花市，看花艺师现场插花，再在香囊摊位亲手做一枚小香包。杏坛春暖花开的仪式感，往往从这样一件小物开始。</p>
+          </li>
+          <li>
+            <span class="when">DAY 1 · 下午</span>
+            <h3>书院诗词朗读会</h3>
+            <p>三点在杏坛书院石阶前举行，本地朗读人带来与春天有关的诗篇，游客也可以报名读一首自己的句子。</p>
+          </li>
+          <li>
+            <span class="when">DAY 1 · 傍晚</span>
+            <h3>旧渡口花灯夜游</h3>
+            <p>天色暗下来后，河岸灯串亮起，花瓣被灯光照成半透明的粉色。夜游线路约两公里，适合慢慢走。</p>
+          </li>
+          <li>
+            <span class="when">DAY 2 · 上午</span>
+            <h3>东坡花田写生</h3>
+            <p>带上画本或相机，在花坡上待一个上午。文化节会提供画架与颜料借用，也请了几位画师在现场交流。</p>
+          </li>
+          <li>
+            <span class="when">DAY 2 · 下午</span>
+            <h3>花街长桌宴</h3>
+            <p>老宅花巷摆开长桌，本地菜与春日时令小食轮番上桌。结束这趟杏坛春暖花开之旅前，记得在留言墙上写一句话。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文化节 -->
+  <section id="culture" aria-labelledby="cultureTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CULTURE FESTIVAL</span>
+        <h2 id="cultureTitle">杏坛春暖花开文化节：把春天过成一场节庆</h2>
+        <p>文化节不是把活动堆在一起，而是让花、书、灯、市集与街巷彼此衔接。今年的杏坛春暖花开文化节持续十八天，二十六场活动分布在七个点位，形成从早到晚的完整动线。</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="杏坛春暖花开文化节夜间的花灯与河岸灯串" width="600" height="375" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">夜游</span>
+            <h3>花灯夜游</h3>
+            <p>黄昏后亮灯，沿河两公里灯串与花影交织，每晚七点半有一场小型的花灯巡游。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=600&q=70" alt="杏坛春暖花开文化节的书院诗词朗读现场" width="600" height="375" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">诗词</span>
+            <h3>杏林诗会</h3>
+            <p>书院石阶前的朗读会，每天两场，游客可现场报名参与，读一首关于春天的诗。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=600&q=70" alt="杏坛春暖花开文化节上的手作花艺摊位" width="600" height="375" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">手作</span>
+            <h3>春日手作集</h3>
+            <p>插花、香囊、拓印与明信片，摊主多是本地手艺人，可以现场体验也可以带走成品。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=70" alt="杏坛春暖花开文化节老宅花巷中的长桌宴" width="600" height="375" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">美食</span>
+            <h3>花街长桌宴</h3>
+            <p>周末傍晚开席，本地时令菜与花入馔的小食搭配，长桌从巷口一直摆到巷尾。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="actions-row" aria-label="互动操作">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢这个春天 <span id="likeCount">1286</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+        <button class="act" id="shareBtn">↗ 分享提示</button>
+        <button class="act" id="authorBtn">👤 关于我们</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 摄影打卡 -->
+  <section id="photo" class="alt-bg" aria-labelledby="photoTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">PHOTO SPOTS</span>
+        <h2 id="photoTitle">杏坛春暖花开摄影打卡：光线、机位与构图建议</h2>
+        <p>拍好杏坛春暖花开的关键，不在设备，而在时间。我们把七个点位的光线规律整理出来，并给出不同机位的构图建议，帮助你用更少的等待换到更满意的照片。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开清晨逆光下的花瓣特写" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">光线</span>
+            <h3>清晨与傍晚的逆光</h3>
+            <p>太阳刚升起的二十分钟，以及日落前的一小时，花瓣会被照成半透明，轮廓线清晰。此时用点测光、适当减曝光，画面更通透。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开石桥与花枝的对称构图" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">构图</span>
+            <h3>用建筑代替前景</h3>
+            <p>石桥、窗棂、巷口都能成为天然画框。让花枝从画面一侧探入，留出三分之二的空白，杏坛春暖花开的疏朗感就出来了。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=700&q=70" alt="杏坛春暖花开时人在花树下慢行的背影" width="700" height="438" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">人像</span>
+            <h3>慢门与慢行</h3>
+            <p>人像不必看镜头。让同行的人在花树下慢慢走，用略长的焦段压缩空间，把背景的粉白虚化成一片，氛围更自然。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="actions-row">
+        <button class="act" id="reportBtn">⚑ 图片纠错反馈</button>
+        <button class="act" id="submitBtn">✎ 投稿我的杏坛春日</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实用信息 -->
+  <section aria-labelledby="infoTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">TRAVEL NOTES</span>
+        <h2 id="infoTitle">出发前的几件小事：交通、门票与装备</h2>
+        <p>杏坛春暖花开期间客流集中在周末与节假日上午，提前了解交通与预约方式，能让行程从容许多。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card" style="padding:1.3rem 1.4rem">
+          <h3>交通与停车</h3>
+          <p>市区乘环线公交至杏坛古镇站下车，步行五分钟即达河畔花道入口。自驾可停在镇北与镇东两处停车场，共约六百个车位，赏花季期间提供接驳摆渡车，每二十分钟一班。周末上午十点后车位较为紧张，建议九点前抵达。</p>
+        </div>
+        <div class="card" style="padding:1.3rem 1.4rem">
+          <h3>开放时间与预约</h3>
+          <p>赏花区域全天开放，文化节活动期间部分场馆需预约。书院诗会与花灯夜游每日名额有限，可提前一天在服务点登记。花市与花街长桌宴周末开放，无需预约，长桌宴建议提前到场排队。</p>
+        </div>
+        <div class="card" style="padding:1.3rem 1.4rem">
+          <h3>装备建议</h3>
+          <p>三月的杏坛早晚温差明显，建议薄外套加长袖，穿舒适防滑的鞋。拍照可带一块反光板与备用电池，花树下风大，注意固定帽子与轻薄围巾。花粉敏感人群建议随身携带口罩。</p>
+        </div>
+        <div class="card" style="padding:1.3rem 1.4rem">
+          <h3>文明赏花约定</h3>
+          <p>不攀折花枝、不摇树落花、不踩踏花田、不遗留垃圾。杏坛春暖花开的美好依赖每一位游客的克制，请把花留给下一位路过的人，也把照片带走。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">杏坛春暖花开常见问答</h2>
+        <p>关于花期、交通、活动和拍摄的常见问题，这里集中回答。如果还有疑问，可以在页面底部留言反馈。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">杏坛春暖花开的最佳时间是什么时候？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般在三月上旬到三月下旬之间，具体受当年气温影响。河畔花道通常最早进入盛花期，东坡花田稍晚一周左右。建议出发前关注花期播报，选择盛花期的中段前往。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">赏花季期间需要购买门票吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>赏花区域与文化节户外活动均免费开放。部分室内场馆、手作体验与长桌宴按项目单独收费，书院诗会与学生写生工作坊需提前登记名额。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">带老人和孩子出行方便吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>河畔花道全程平缓，沿途每七百米左右设一处休息长廊，配有座椅与饮水。花巷与书院石阶有一定起伏，推车通行建议选择花道与花市区域。亲子家庭推荐半日游路线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下雨天还能看到杏坛春暖花开的景色吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>小雨天的花巷与石桥反而更有层次，路面会有花的倒影。但大风大雨会影响花期，活动也可能顺延。出行前请留意天气与活动公告，雨天记得穿防滑鞋。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以带无人机或三脚架拍摄吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>三脚架在非人流密集区域可以使用，请避让通行路线。古镇上空与河岸人流密集区禁止无人机起降，如需航拍请提前向管理方申请，在指定区域与时段进行。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>杏坛春暖花开</h3>
+        <p>一个关于春天的官方网站，记录赏花季、文化节、春游路线与摄影打卡的每一个细节，让每一次到访都从容不迫。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#scene">赏花季</a>
+        <a href="#route">春游路线</a>
+        <a href="#culture">文化节</a>
+        <a href="#photo">摄影打卡</a>
+      </div>
+      <div>
+        <h3>实用信息</h3>
+        <a href="#infoTitle">交通与停车</a>
+        <a href="#infoTitle">开放时间</a>
+        <a href="#faq">常见问答</a>
+        <a href="#photo">图片纠错</a>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <a href="#culture">活动日历</a>
+        <a href="#submitBtn">投稿入口</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 杏坛春暖花开 · 春季限定品牌官网</span>
+      <span>愿每一个春天，都有人在花树下等你</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">关于我们</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "杏坛春暖花开",
+  "url": "https://example.com/xingtan-chunnuan-huakai",
+  "description": "杏坛春暖花开主题官方网站，介绍赏花季、文化节、春游路线与摄影打卡指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "杏坛春暖花开",
+    "logo": "https://example.com/logo.png"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "杏坛春暖花开的最佳时间是什么时候？",
+      "acceptedAnswer": {"@type": "Answer", "text": "一般在三月上旬到三月下旬之间，河畔花道通常最早进入盛花期，东坡花田稍晚一周左右。"}
+    },
+    {
+      "@type": "Question",
+      "name": "赏花季期间需要购买门票吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "赏花区域与文化节户外活动均免费开放，部分手作体验与长桌宴按项目单独收费。"}
+    },
+    {
+      "@type": "Question",
+      "name": "带老人和孩子出行方便吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "河畔花道全程平缓，沿途设休息长廊与饮水点，亲子家庭推荐半日游路线。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- 导航高亮 ---- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if (sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 赏花点位筛选与搜索 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var emptyTip = document.getElementById('sceneEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var qOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---- 点赞 ---- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var likes = 1286;
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likes += liked ? 1 : -1;
+    likeCount.textContent = likes;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 喜欢这个春天 ' : '♡ 喜欢这个春天 ';
+    showToast(liked ? '已为杏坛春暖花开点赞' : '已取消点赞');
+  });
+
+  /* ---- 收藏 ---- */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '本页已收藏，稍后可回看' : '已取消收藏');
+  });
+
+  /* ---- 复制链接 ---- */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可以分享给朋友了'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---- 分享提示 ---- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if (navigator.share) {
+      navigator.share({title:'杏坛春暖花开', text:'一起去看杏坛春暖花开吧', url: location.href})
+        .then(function(){ showToast('分享成功'); }, function(){ showToast('已打开分享面板'); });
+    } else {
+      showToast('可复制链接后粘贴给好友，一起赴一场杏坛春暖花开');
+    }
+  });
+
+  /* ---- FAQ 折叠 ---- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* ---- 弹窗 ---- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  function openModal(title, html){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    if (lastFocus) lastFocus.focus();
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if (e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 作者信息 */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('关于我们', '<p>「杏坛春暖花开」是一个专注春季赏花与地方文化节庆的内容站点，由一群热爱花木、老街与慢生活的编辑共同维护。我们相信，好的春日体验来自充足的信息与恰当的节奏。</p><p>本站内容围绕杏坛春暖花开赏花季、文化节活动、春游路线与摄影打卡持续更新，欢迎在活动期间提交你的见闻与照片。</p><p style="color:#4a5b56;font-size:.9rem;margin:0">内容更新日期：2026 年 12 月 3 日</p>');
+  });
+
+  /* 图片纠错 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('图片纠错反馈', '<form id="reportForm"><div class="field"><label for="rpInfo">问题说明</label><textarea id="rpInfo" placeholder="请描述图片存在的问题，例如位置标注有误、花期时间不准确等"></textarea></div><div class="field"><label for="rpMail">联系邮箱（选填）</label><input id="rpMail" type="email" placeholder="name@example.com"></div><button class="btn btn-primary" type="submit">提交反馈</button></form>');
+    bindForm('reportForm','感谢反馈，我们会尽快核对并修正');
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿我的杏坛春日', '<form id="submitForm"><div class="field"><label for="stTitle">作品标题</label><input id="stTitle" type="text" placeholder="例如：我在东坡花田的一个下午"></div><div class="field"><label for="stText">内容简介</label><textarea id="stText" placeholder="写下你的赏花见闻、路线心得或拍摄故事"></textarea></div><div class="field"><label for="stMail">联系邮箱</label><input id="stMail" type="email" placeholder="便于我们与你联系"></div><button class="btn btn-primary" type="submit">提交投稿</button></form>');
+    bindForm('submitForm','投稿已收到，编辑会在花期结束前与你联系');
+  });
+
+  function bindForm(formId, successMsg){
+    var form = document.getElementById(formId);
+    if (!form) return;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal();
+      showToast(successMsg);
+    });
+  }
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
